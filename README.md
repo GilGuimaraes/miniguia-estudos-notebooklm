@@ -9,6 +9,7 @@ O caderno temático foi desenvolvido utilizando materiais de estudo sobre:
 - Python
 - Excel
 - Power BI
+
  
 O objetivo é consolidar conhecimentos, gerar resumos inteligentes, estruturar conceitos importantes e criar uma biblioteca de prompts reutilizáveis.
  
