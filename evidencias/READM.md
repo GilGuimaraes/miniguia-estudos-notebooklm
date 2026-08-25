@@ -5,7 +5,7 @@ Esta pasta contém capturas de tela das respostas geradas pelo NotebookLM durant
 ## Evidências coletadas
  
 - Resumo executivo dos documentos
-
+![Resumorints/resumo-executivo.png
 - Trilha de estudos sugerida
 
 - Glossário de conceitos
