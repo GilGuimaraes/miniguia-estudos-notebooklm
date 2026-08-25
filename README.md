@@ -204,3 +204,18 @@ Como este conceito pode ser aplicado utilizando Power BI, Python e Power Automat
 # ✅ Conclusão
  
 O NotebookLM demonstrou ser uma ferramenta eficiente para organização do conhecimento, resumindo conteúdos, respondendo perguntas contextualizadas e apoiando a criação de materiais de estudo personalizados.
+
+
+## 📸 Evidências de Uso do NotebookLM
+ 
+### Resumo Executivo
+
+![Resumorints/resumo-executivo.png
+ 
+### Trilha de Estudos
+
+assets/prints/trilha-estudos.png
+ 
+### Glossário
+
+![Glossárints/glossario.png
