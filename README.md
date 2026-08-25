@@ -210,7 +210,7 @@ O NotebookLM demonstrou ser uma ferramenta eficiente para organização do conhe
  
 ### Resumo Executivo
 
-![Resumorints/resumo-executivo.png
+![Resumorints/Resumo executivo.png
  
 ### Trilha de Estudos
 
